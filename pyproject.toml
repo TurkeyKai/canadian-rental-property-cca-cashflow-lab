@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "canadian-rental-property-cca-cashflow-lab"
+version = "1.0.0"
+description = "Zero-dependency Canadian Rental Property Cash Flow, CRA Form T776, Class 1 (4%) CCA Depreciation & Recapture Tax Simulator with local LM Studio advisor"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Kai Teng"}]
+dependencies = []
+
+[project.scripts]
+canadian-rental-property-cca-cashflow-lab = "ca_rental_cca.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
